@@ -1,38 +1,48 @@
 # 👋 Olá, eu sou Victor
 
-<p align="left">Analista de Dados | Belo Horizonte/MG | 5+ anos de experiência em instituições financeiras, fintechs e setor público</p>
+**Analista de Dados Sênior | Automação de Processos | Business Intelligence**
 
----
+Belo Horizonte, MG · Brasil
 
-## 🧩 Sobre mim
+## Sobre mim
 
-Profissional de dados com experiência em **contabilidade, backoffice e análise de dados**.  
-Atuo na criação de **pipelines ETL/ELT** em Python e SQL, **modelos analíticos** e **dashboards de BI** que melhoram a qualidade dos dados, reduzem retrabalho e aceleram a tomada de decisão.  
+Sou analista de dados com formação em Ciências Contábeis e mais de cinco anos de experiência profissional, com atuação nos setores financeiro, de saúde e público.
 
-- Experiência em ambientes ágeis (Scrum)  
-- Nuvens: **GCP**, **AWS**, **Snowflake**  
-- Foco em dados confiáveis e insights acionáveis  
+Desenvolvo análises, indicadores, dashboards e pipelines de dados com foco em eficiência operacional, qualidade da informação e apoio à tomada de decisão.
 
----
+A automação de processos é um dos principais focos do meu trabalho. Um exemplo prático: uma rotina de conciliação que levava quatro horas no Excel passou a rodar em até 15 minutos.
 
-## ⚙️ Linguagens e ferramentas
+## Competências e tecnologias
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="VSCode" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="GitHub" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="40" alt="Anaconda" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40" alt="Google Cloud" />
-</div>
+| Área | Ferramentas e práticas |
+| --- | --- |
+| Análise de dados | SQL, Python, análise de indicadores e modelagem de dados |
+| Business Intelligence | Power BI, Looker, Tableau |
+| Engenharia de dados | ETL/ELT, Apache Airflow, dbt, n8n e automação |
+| Bancos e plataformas de dados | PostgreSQL, Oracle, Snowflake, BigQuery, Supabase |
+| Cloud e desenvolvimento | GCP, AWS, Docker, Git e GitHub |
 
----
+## Projetos em destaque
 
-## 📫 Contato
+### [Radar de Expansão](https://github.com/victormoraisp/radar-expansao)
+Projeto de inteligência de mercado para apoiar a seleção de municípios mineiros para expansão de redes de academias. Utiliza dados públicos do IBGE e do Banco Central, pipeline com camadas bronze, silver e gold, atualização automatizada via n8n e painel interativo em Streamlit.
 
-- [LinkedIn](https://www.linkedin.com/in/seu-linkedin/)  
-- [Portifólio](https://talantlabs.com.br/)
+**Stack:** Python, SQL, Supabase, n8n e Streamlit.
+
+[Ver demonstração do painel](https://radar-expansao-mg.streamlit.app/) · [Apresentação executiva](https://github.com/victormoraisp/radar-expansao/blob/main/docs/radar-expansao-apresentacao.pdf)
+
+### [Pipeline de Engenharia de Dados – NovaDrive Motors](https://github.com/victormoraisp/Engenharia_de_Dados_SQL_Docker_AWS_Airflow_Snowflake_DBT_Python)
+Projeto prático que simula a integração de dados de um ERP a um Data Warehouse, com ingestão, orquestração, transformação e disponibilização para análise.
+
+**Stack:** PostgreSQL, Python, AWS, Docker, Airflow, Snowflake e dbt.
+
+### [Dashboard de Vendas – Bamaq](https://github.com/victormoraisp/Power_BI_Dashboard_Vendas_Bamaq)
+Projeto de BI com dados fictícios, voltado à análise de faturamento, margem e desempenho comercial, com navegação interativa e visualizações desenvolvidas em Power BI.
+
+**Stack:** Power BI e Figma.
+
+## Contato
+
+- [LinkedIn](https://www.linkedin.com/in/victormoraispaiva/)
+- [Talant Labs](https://talantlabs.com.br/)
 - E-mail: victor_morais@yahoo.com.br
-
